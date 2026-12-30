@@ -39,7 +39,9 @@ git clone https://github.com/ombhojane/launchguard
 cd launchguard
 pip install -r requirements.txt
 hf download ombhojane/launchguard --repo-type dataset --local-dir data \
-  --include "period2/scored_paths.parquet" "period2/final_thresholds.json" "period2/llm_gpt-5.4-nano_v6_llm_r*.jsonl"
+  --include "period2/scored_paths.parquet" \
+  --include "period2/final_thresholds.json" \
+  --include "period2/llm_gpt-5.4-nano_v6_llm_r*.jsonl"
 python src/agent_full.py
 ```
 
