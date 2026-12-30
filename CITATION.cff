@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "An LLM Trading Agent That Protects Capital in Memecoin Markets"
+type: software
+license: MIT
+repository-code: "https://github.com/ombhojane/launchguard"
+date-released: "2026-12-30"
+authors:
+  - given-names: Sachin
+    family-names: Malave
+    affiliation: "A. P. Shah Institute of Technology"
+  - given-names: Bharti
+    family-names: Khemani
+    affiliation: "A. P. Shah Institute of Technology"
+  - given-names: Uttam
+    family-names: Kolekar
+    affiliation: "A. P. Shah Institute of Technology"
+  - given-names: Rushikesh
+    family-names: Nikam
+    affiliation: "A. P. Shah Institute of Technology"
+  - given-names: Om
+    family-names: Bhojane
+    affiliation: "A. P. Shah Institute of Technology"
+  - given-names: Mihir
+    family-names: Amin
+    affiliation: "A. P. Shah Institute of Technology"
+  - given-names: Sairaj
+    family-names: Bokand
+    affiliation: "A. P. Shah Institute of Technology"
+  - given-names: Shreyas
+    family-names: Bhalekar
+    affiliation: "A. P. Shah Institute of Technology"
