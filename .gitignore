@@ -1,0 +1,10 @@
+data/
+figures/*.pdf
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+pipeline/out/
+pipeline/raw/
+.claude/
